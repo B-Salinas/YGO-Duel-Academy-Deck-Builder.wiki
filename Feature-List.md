@@ -9,33 +9,33 @@ _YGO DA Deck Builder_ is inspired by the Yu-Gi-Oh! GX Duel Academy's Deck Editor
 ## 2. Hosting on Heroku
 
 ## 3. Trunk
-- Logged in Users can browse through cards they own in their trunk.
-- Logged in Users can sort or filter through cards they own in their trunk.
+- Logged in Duelists can browse through cards they own in their trunk.
+- Logged in Duelists can sort or filter through cards they own in their trunk.
 
 ## 4. Deck
-- Logged in Users can browse through cards within their deck.
-- Logged in Users can sort or filter through the cards within their deck.
-- Logged in Users can cycle through different decks they have created.
-- Logged in Users can create, edit, rename, or delete their decks. 
-- **Logged in Users can only have a maximum of 9 decks.**
+- Logged in Duelists can browse through cards within their deck.
+- Logged in Duelists can sort or filter through the cards within their deck.
+- Logged in Duelists can cycle through different decks they have created.
+- Logged in Duelists can create, edit, rename, or delete their decks. 
+- **Logged in Duelists can only have a maximum of 9 decks.**
 
 ## 5. Store
-- Logged in Users can aquire new packs of cards available at the Store.
-- Logged in Users can only aquire 2 free packs of cards a day. 
-- All Logged in Users can see the packs of cards available at the Store.
+- Logged in Duelists can aquire new packs of cards available at the Store.
+- Logged in Duelists can only aquire 2 free packs of cards a day. 
+- All Logged in Duelists can see the packs of cards available at the Store.
 
 ## 6. Profile
-- Logged in Users can view their profile information:
-    - Current Date
+- Logged in Duelists can view and edit their profile information:
+    - Current Date (not editable)
     - Profile Picture
     - Name
     - Dorm
     - Title
-    - Number of Cards Owned / 1200
-    - Number of Decks Created / 9
+    - Number of Cards Owned / 1200 (not editable)
+    - Number of Decks Created / 9 (not editable)
 
 # Bonus Features
-- Allowing Users to pick a default profile picture upon account creation.
+- Allowing Duelists to pick a default profile picture upon account creation.
 - The ability to favorite cards.
 - Playing the actual Yu-Gi-Oh! GX Duel Academy Deck Editor music that is found in game, along with dynamic response sounds.
  

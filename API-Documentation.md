@@ -1,0 +1,35 @@
+# API Routes
+This web app allows the following API routes to dynamically update the page to create a single-page app-like feel for specific features for the user. 
+
+## Session
+### `api/auth/contine`
+- **POST** - Creates an existing duelist's session
+
+### `api/auth/save-and-quit`
+- **DELETE** - Deletes an existing duelist's session
+
+### `api/auth/new-game`
+- **POST** - Creates a new duelist's session.
+
+
+## Duelists
+### `api/duelist`
+- **POST** - Creates a duelist
+
+### `api/duelist/:id`
+- **GET** - Retrieves a duelist's profile
+- **PATCH** - Updates a duelist's profile details
+- **DELETE** - Deletes a duelist account
+
+### `api/duelist/:id/deck`
+- **GET** - Retrieves all decks a duelist has created
+
+### `api/duelist/:id/deck/:id`
+- **DELETE** - Deletes a deck a duelist has created
+
+## Store
+### `api/store/packs`
+- **GET** - Retrieves all packs of cards
+
+### `api/store/packs/:id`
+- **GET** - Retrieves a specific pack of cards

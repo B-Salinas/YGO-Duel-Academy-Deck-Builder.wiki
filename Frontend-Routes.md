@@ -6,8 +6,8 @@
 ### Menu
 - `GET /` (after authentication)
 
-### Deck Builder
-- `GET /Deck-Builder`
+### Deck Editor
+- `GET /Edit-Deck`
 
 ### Store
 - `GET /Store`
