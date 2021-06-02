@@ -1,1 +1,1 @@
-![YGO DA Deck Builder Database Schema](/YGO-DA-Deck-Builder.png)
+[[/images/YGO-DA-Deck-Builder.png|YGO DA Deck Builder Database Schema]]
