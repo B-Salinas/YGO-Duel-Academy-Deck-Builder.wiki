@@ -19,13 +19,15 @@ This web app allows the following API routes to dynamically update the page to c
 ### `api/duelist/:id`
 - **GET** - Retrieves a duelist's profile
 - **PATCH** - Updates a duelist's profile details
-- **DELETE** - Deletes a duelist account
+- **DELETE** - Deletes a duelist's profile
 
 ### `api/duelist/:id/deck`
 - **GET** - Retrieves all decks a duelist has created
 
 ### `api/duelist/:id/deck/:id`
-- **DELETE** - Deletes a deck a duelist has created
+- **GET** - Retrieves a duelist's deck
+- **PATCH** - Updates a duelist's deck details
+- **DELETE** - Deletes a duelist's deck
 
 ## Store
 ### `api/store/packs`
