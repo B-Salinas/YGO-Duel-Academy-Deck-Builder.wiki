@@ -1,6 +1,6 @@
 [[/images/YGO-DA-Deck-Builder.png|YGO DA Deck Builder Database Schema]]
 
-## Users
+# Users
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -13,7 +13,7 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-#### Dorms
+### Dorms
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -24,7 +24,7 @@ The available dorms are:
 - Ra Yellow Dorm
 - Obelisk Blue Dorm
 
-#### Titles
+### Titles
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -41,7 +41,7 @@ The available titles are:
 - Prince of Games
 - King of Games
 
-#### Profile Images
+### Profile Images
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -61,7 +61,7 @@ The available profile images are:
 - Fonda Fontaine
 - Chancellor Sheppard
 
-## Decks
+# Decks
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -69,7 +69,7 @@ The available profile images are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-## Monster Cards
+# Monster Cards
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -78,7 +78,7 @@ The available profile images are:
 | updated_at      | datetime      | not null                      |
 
 
-## Spell / Trap Cards 
+# Spell / Trap Cards 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
