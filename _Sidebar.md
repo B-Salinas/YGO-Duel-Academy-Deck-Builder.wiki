@@ -7,4 +7,5 @@ Navigation
 - [Backend Routes](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Backend-Routes)
 
 Check out the developer behind this project!
+
 [![gif of Yuki Judai](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/7682233b-8056-4464-9a52-5232d5d6bdea/d8u6rmf-b971267d-f10b-4444-b5ac-ac29a7497468.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzc2ODIyMzNiLTgwNTYtNDQ2NC05YTUyLTUyMzJkNWQ2YmRlYVwvZDh1NnJtZi1iOTcxMjY3ZC1mMTBiLTQ0NDQtYjVhYy1hYzI5YTc0OTc0NjguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.MV3V71ceEFyOkw2_xzKBitPLPSr3nsxaRdBzc8MopX4)](https://github.com/B-Salinas)
