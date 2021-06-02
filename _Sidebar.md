@@ -1,10 +1,11 @@
 Navigation
 - [Home](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki)
-- [Feature List](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Feature-List)
+- [API Documentation](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/API-Documentation)
 - [Database Schema](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Database-Schema)
-- [User Stories](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/User-Stories)
+- [Feature List](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Feature-List)
 - [Frontend Routes](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Frontend-Routes)
-- [Backend Routes](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/API-Documentation)
+- [User Stories](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/User-Stories)
+
 
 Check out the developer behind this project!
 
