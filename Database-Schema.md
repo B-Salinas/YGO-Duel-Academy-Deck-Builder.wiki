@@ -1,6 +1,6 @@
 [[/images/YGO-DA-Deck-Builder.png|YGO DA Deck Builder Database Schema]]
 
-# Users
+# `Users`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -13,22 +13,26 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-### Dorms
+### `Dorms`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | name            | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
 
 The available dorms are:
 - Silfer Red Dorm
 - Ra Yellow Dorm
 - Obelisk Blue Dorm
 
-### Titles
+### `Titles`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | name            | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
 
 The available titles are:
 - Apprentice Duelist (Default)
@@ -41,11 +45,13 @@ The available titles are:
 - Prince of Games
 - King of Games
 
-### Profile Images
+### `Profile Images`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | img_url         | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
 
 The available profile images are:
 - Pharaoh (Default)
@@ -61,27 +67,103 @@ The available profile images are:
 - Fonda Fontaine
 - Chancellor Sheppard
 
-# Decks
+# `Decks`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
-|                 |               |                               |
+| name            | string        | not null                      |
+| user_id         | integer       | not null, foreignKey          |
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-# Monster Cards
+# `Monster Cards`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
-|                 |               |                               |
+| user_id         | integer       | not null, foreignKey          |
+| deck_id         | integer       | foriegnKey                    |
+| card_id         | integer       | not null                      |
+| name            | string        | not null                      |
+| type            | integer       | not null, foreignKey          |
+| desc            | text          | not null                      |
+| atk             | integer       | not null                      |
+| def             | integer       | not null                      |
+| level           | integer       | not null                      |
+| race            | integer       | not null, foreignKey          |
+| attribute       | integer       | not null, foreignKey          |
+| img_url         | string        | not null                      |
+| img_url_small   | string        | not null                      |
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
 
-# Spell / Trap Cards 
+### `Monster Card Types`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
-|                 |               |                               |
+| type            | string        | not null                      |
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
+
+The available monster card types are:
+- 
+
+### `Monster Card Races`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| race            | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
+
+The available monster card races are:
+- 
+
+### `Monster Card Attributes`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| attributes      | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
+
+The available monster card attributes are:
+- 
+
+# `Spell / Trap Cards`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| user_id         | integer       | not null, foreignKey          |
+| deck_id         | integer       | foriegnKey                    |
+| card_id         | integer       | not null                      |
+| name            | string        | not null                      |
+| type            | integer       | not null, foreignKey          |
+| desc            | text          | not null                      |
+| race            | integer       | not null, foreignKey          |
+| img_url         | string        | not null                      |
+| img_url_small   | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
+
+### `Spell / Trap Card Types`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| type            | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
+
+The available spell / trap card types are:
+- 
+
+### `Spell / Trap Card Races`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| races           | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
+
+The available spell / trap card races are:
+- 
