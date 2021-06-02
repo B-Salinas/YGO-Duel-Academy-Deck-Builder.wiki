@@ -11,6 +11,8 @@ _YGO DA Deck Builder_ is inspired by the Yu-Gi-Oh! GX Duel Academy's Deck Editor
 ## 3. Trunk
 - Logged in Duelists can browse through cards they own in their trunk.
 - Logged in Duelists can sort or filter through cards they own in their trunk.
+- Logged in Users can add new cards to their trunk after opening packs from the Store.
+- Logged in Users can delete cards from their trunk. 
 
 ## 4. Deck
 - Logged in Duelists can browse through cards within their deck.
@@ -21,7 +23,7 @@ _YGO DA Deck Builder_ is inspired by the Yu-Gi-Oh! GX Duel Academy's Deck Editor
 
 ## 5. Store
 - Logged in Duelists can aquire new packs of cards available at the Store.
-- Logged in Duelists can only aquire 2 free packs of cards a day. 
+- Logged in Duelists can only aquire 2 free packs of 5 cards a day. 
 - All Logged in Duelists can see the packs of cards available at the Store.
 
 ## 6. Profile

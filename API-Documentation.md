@@ -29,6 +29,13 @@ This web app allows the following API routes to dynamically update the page to c
 - **PATCH** - Updates a duelist's deck details
 - **DELETE** - Deletes a duelist's deck
 
+### `api/duelist/:id/card`
+- **GET** - Retrieves all cards in a duelist's trunk
+
+### `api/duelist/:id/card/:id`
+- **GET** - Retrieves a duelist's card
+- **DELETE** - Deletes a duelist's card
+
 ## Store
 ### `api/store/packs`
 - **GET** - Retrieves all packs of cards
