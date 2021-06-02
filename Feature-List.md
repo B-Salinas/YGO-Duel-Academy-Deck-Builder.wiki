@@ -3,8 +3,9 @@ _YGO DA Deck Builder_ is inspired by the Yu-Gi-Oh! GX Duel Academy's Deck Editor
 
 ### New Account Creation
 - Users can register, log in, and log out.
-- Users cannot access any features (browsing owned cards, or building decks) if they are not signed in.
-- Upon registering, Users will be given the option to choose a default deck (Fire, Water, Wind).
+- Users can use a demo log in to try out the site.
+- Users cannot access any features (acquiring new cards, browsing owned cards, or building decks) if they are not signed in.
+
 
 ### Personal Digitial Assistant 
 - Users can access their Personal Digitial Assistant, or PDA, after registering for an account or logging in.
