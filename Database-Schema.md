@@ -13,6 +13,9 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- A `user` **.hasMany** `decks`
+- A `user` **.hasMany** `monster_cards`
+- A `user` **.hasMany** `spell_trap_cards`
 - FOREIGN KEY `dorm_id` REFERENCES `Dorms(id)`
 - FOREIGN KEY `title_id` REFERENCES `Titles(id)`
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
@@ -76,6 +79,9 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- A `deck` **.belongsTo** a `user`
+- A `deck` **.hasMany** `monster_cards`
+- A `deck` **.hasMany** `spell_trap_cards`
 - FOREIGN KEY `user_id` REFERENCES `Users(id)`
 
 # `Monster Cards`
@@ -98,6 +104,8 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- A `monster_card` **.belongsTo** a `user`
+- A `monster_card` **.belongsTo** a `deck`
 - FOREIGN KEY `user_id` REFERENCES `Users(id)`
 - FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
 - FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
@@ -151,16 +159,8 @@
 > - Pyro
 > - Dinosaur
 > - Wyrm
-> - Cyberse
 > - Divine Beast
 > - Creator-God
-> - Cyverse
-> - Mai
-> - Pegasus
-> - Ishizu
-> - Joey
-> - Kaiba
-> - Yugi
 
 #### `Monster Card Attributes`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -195,6 +195,8 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- A `spell_trap_card` **.belongsTo** a `user`
+- A `spell_trap_card` **.belongsTo** a `deck`
 - FOREIGN KEY `user_id` REFERENCES `Users(id)`
 - FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
 - FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
