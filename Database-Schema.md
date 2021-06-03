@@ -20,6 +20,8 @@
 - FOREIGN KEY `title_id` REFERENCES `Titles(id)`
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
 
+#### Additional Tables
+
 <details>
   <summary> <code> Dorms </code> </summary>
     <br>
@@ -61,7 +63,6 @@
 > - King of Games
 
 </details>
-
 
 <details>
   <summary> <code> Profile Images </code> </summary>
@@ -129,6 +130,7 @@
 - FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
 - FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
 
+#### Additional Tables 
 
 <details>
   <summary> <code> Monster Card Types <code> </summary>
@@ -148,8 +150,6 @@
 > - Fusion
 
 </details>
-
-
 
 <details>
   <summary> <code> Monster Card Races </code> </summary>
@@ -191,8 +191,6 @@
 > - Creator-God
 
 </details>
-
-
 
 <details>
   <summary> <code> Monster Card Attributes </code> </summary>
@@ -239,6 +237,7 @@
 - FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
 - FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
 
+#### Additional Tables 
 
 <details>
   <summary> <code> Spell / Trap Card Types </code> </summary>
