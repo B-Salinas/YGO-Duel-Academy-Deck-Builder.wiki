@@ -38,8 +38,6 @@
 
 </details>
 
-
-<br>
 <details>
   <summary> <code> Titles </code> </summary>
     <br> 
@@ -65,7 +63,6 @@
 </details>
 
 
-<br>
 <details>
   <summary> <code> Profile Images </code> </summary>
     <br> 
