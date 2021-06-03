@@ -21,7 +21,7 @@
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
 
 <details>
-  <summary> <h2> Dorms </h2> </summary>
+  <summary> <h3> <code> Dorms </code>  </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -40,7 +40,7 @@
 
 
 <details>
-  <summary> <h2> Titles </h2> </summary>
+  <summary> <h3> <code> Titles </code> </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -65,7 +65,7 @@
 
 
 <details>
-  <summary> <h2> Profile Images </h2> </summary>
+  <summary> <h3> <code> Profile Images </code> </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -131,7 +131,7 @@
 
 
 <details>
-    <summary> <h2> Monster Card Types </h2> </summary>
+    <summary> <h3> <code> Monster Card Types <code> </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -151,7 +151,7 @@
 
 
 <details>
-    <summary> <h2> Monster Card Races </h2> </summary>
+    <summary> <h3> <code> Monster Card Races </code> </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -193,7 +193,7 @@
 
 
 <details>
-    <summary> <h2> Monster Card Attributes </h2> </summary>
+    <summary> <h3> <code> Monster Card Attributes </code> </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -238,7 +238,7 @@
 
 
 <details>
-    <summary><h2>Spell / Trap Card Types</h2></summary>
+    <summary> <h3> <code> Spell / Trap Card Types <code> </h3> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -254,7 +254,7 @@
 </details>
 
 <details>
-<summary><h2>Spell / Trap Card Races</h2></summary>
+<summary> <h3> <code> Spell / Trap Card Races </code> </h3></summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
