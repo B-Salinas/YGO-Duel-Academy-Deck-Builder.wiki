@@ -113,7 +113,10 @@
 | updated_at      | datetime      | not null                      |
 
 > The available monster card types are:
-> - 
+> - Normal
+> - Effect
+> - Ritual
+> - Fusion
 
 #### `Monster Card Races`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -124,7 +127,40 @@
 | updated_at      | datetime      | not null                      |
 
 > The available monster card races are:
-> - 
+> - Zombie 
+> - Fiend
+> - Normal
+> - Rock
+> - Warrior 
+> - Winged Beast
+> - Spellcaster
+> - Beast
+> - Fairy
+> - Fish
+> - Beast-Warrior
+> - Thunder
+> - Machine
+> - Sea
+> - Serpent
+> - Aqua
+> - Plant
+> - Dragon
+> - Reptile
+> - Psychic
+> - Insect
+> - Pyro
+> - Dinosaur
+> - Wyrm
+> - Cyberse
+> - Divine Beast
+> - Creator-God
+> - Cyverse
+> - Mai
+> - Pegasus
+> - Ishizu
+> - Joey
+> - Kaiba
+> - Yugi
 
 #### `Monster Card Attributes`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -135,7 +171,13 @@
 | updated_at      | datetime      | not null                      |
 
 > The available monster card attributes are:
-> - 
+> - Dark
+> - Earth
+> - Fire
+> - Light
+> - Water
+> - Wind
+> - Divine
 
 # `Spell / Trap Cards`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -170,6 +212,7 @@
 > - Spell
 > - Trap
 
+
 #### `Spell / Trap Card Races`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -179,4 +222,14 @@
 | updated_at      | datetime      | not null                      |
 
 > The available spell / trap card races are:
-> - 
+> - Spell
+    > - Normal
+    > - Equip
+    > - Field
+    > - Quick-Play
+    > - Continuous
+    > - Ritual
+> - Trap
+    > - Normal
+    > - Continuous
+    > - Counter
