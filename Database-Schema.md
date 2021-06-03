@@ -39,15 +39,15 @@ The available dorms are:
 | updated_at      | datetime      | not null                      |
 
 > The available titles are:
-- Apprentice Duelist (Default)
-- Average Duelist
-- Fiery Duelist
-- Calm Duelist
-- Superior Duelist
-- Honored Duelist
-- Elite Duelist
-- Prince of Games
-- King of Games
+> - Apprentice Duelist (Default)
+> - Average Duelist
+> - Fiery Duelist
+> - Calm Duelist
+> - Superior Duelist
+> - Honored Duelist
+> - Elite Duelist
+> - Prince of Games
+> - King of Games
 
 #### `Profile Images`
 | **Column Name** | **Data Type** | **Details**                   |
