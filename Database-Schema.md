@@ -21,7 +21,7 @@
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
 
 <details>
-  <summary> <h4> <code> Dorms </code>  </h4> </summary>
+  <summary> <code> Dorms </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -40,7 +40,7 @@
 
 
 <details>
-  <summary> <h4> <code> Titles </code> </h4> </summary>
+  <summary> <code> Titles </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -65,7 +65,7 @@
 
 
 <details>
-  <summary> <h4> <code> Profile Images </code> </h4> </summary>
+  <summary> <code> Profile Images </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -131,20 +131,20 @@
 
 
 <details>
-    <summary> <h4> <code> Monster Card Types <code> </h4> </summary>
+    <summary> <code> Monster Card Types <code> </summary>
 
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| type            | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+    | **Column Name** | **Data Type** | **Details**                   |
+    |-----------------|---------------|-------------------------------|
+    | id              | integer       | serial, not null, primary key |
+    | type            | string        | not null                      |
+    | created_at      | datetime      | not null                      | 
+    | updated_at      | datetime      | not null                      |
 
-> The available monster card types are:
-> - Normal
-> - Effect
-> - Ritual
-> - Fusion
+    > The available monster card types are:
+    > - Normal
+    > - Effect
+    > - Ritual
+    > - Fusion
 
 </details>
 
@@ -153,40 +153,40 @@
 <details>
     <summary> <h4> <code> Monster Card Races </code> </h4> </summary>
 
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| race            | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+    | **Column Name** | **Data Type** | **Details**                   |
+    |-----------------|---------------|-------------------------------|
+    | id              | integer       | serial, not null, primary key |
+    | race            | string        | not null                      |
+    | created_at      | datetime      | not null                      | 
+    | updated_at      | datetime      | not null                      |
 
-> The available monster card races are:
-> - Zombie 
-> - Fiend
-> - Normal
-> - Rock
-> - Warrior 
-> - Winged Beast
-> - Spellcaster
-> - Beast
-> - Fairy
-> - Fish
-> - Beast-Warrior
-> - Thunder
-> - Machine
-> - Sea
-> - Serpent
-> - Aqua
-> - Plant
-> - Dragon
-> - Reptile
-> - Psychic
-> - Insect
-> - Pyro
-> - Dinosaur
-> - Wyrm
-> - Divine Beast
-> - Creator-God
+    > The available monster card races are:
+    > - Zombie 
+    > - Fiend
+    > - Normal
+    > - Rock
+    > - Warrior 
+    > - Winged Beast
+    > - Spellcaster
+    > - Beast
+    > - Fairy
+    > - Fish
+    > - Beast-Warrior
+    > - Thunder
+    > - Machine
+    > - Sea
+    > - Serpent
+    > - Aqua
+    > - Plant
+    > - Dragon
+    > - Reptile
+    > - Psychic
+    > - Insect
+    > - Pyro
+    > - Dinosaur
+    > - Wyrm
+    > - Divine Beast
+    > - Creator-God
 
 </details>
 
@@ -195,21 +195,21 @@
 <details>
     <summary> <h4> <code> Monster Card Attributes </code> </h4> </summary>
 
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| attributes      | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+    | **Column Name** | **Data Type** | **Details**                   |
+    |-----------------|---------------|-------------------------------|
+    | id              | integer       | serial, not null, primary key |
+    | attributes      | string        | not null                      |
+    | created_at      | datetime      | not null                      | 
+    | updated_at      | datetime      | not null                      |
 
-> The available monster card attributes are:
-> - Dark
-> - Earth
-> - Fire
-> - Light
-> - Water
-> - Wind
-> - Divine
+    > The available monster card attributes are:
+    > - Dark
+    > - Earth
+    > - Fire
+    > - Light
+    > - Water
+    > - Wind
+    > - Divine
 
 </details>
 
@@ -240,40 +240,40 @@
 <details>
     <summary> <h4> <code> Spell / Trap Card Types <code> </h4> </summary>
 
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| type            | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+    | **Column Name** | **Data Type** | **Details**                   |
+    |-----------------|---------------|-------------------------------|
+    | id              | integer       | serial, not null, primary key |
+    | type            | string        | not null                      |
+    | created_at      | datetime      | not null                      | 
+    | updated_at      | datetime      | not null                      |
 
-> The available spell / trap card types are:
-> - Spell
-> - Trap
+    > The available spell / trap card types are:
+    > - Spell
+    > - Trap
 
 </details>
 
 <details>
-<summary> <h4> <code> Spell / Trap Card Races </code> </h4></summary>
+    <summary> <h4> <code> Spell / Trap Card Races </code> </h4></summary>
 
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| races           | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+    | **Column Name** | **Data Type** | **Details**                   |
+    |-----------------|---------------|-------------------------------|
+    | id              | integer       | serial, not null, primary key |
+    | races           | string        | not null                      |
+    | created_at      | datetime      | not null                      | 
+    | updated_at      | datetime      | not null                      |
 
-> The available spell / trap card races are:
-> - Spell
-    > - Normal
-    > - Equip
-    > - Field
-    > - Quick-Play
-    > - Continuous
-    > - Ritual
-> - Trap
-    > - Normal
-    > - Continuous
-    > - Counter
+    > The available spell / trap card races are:
+    > - Spell
+        > - Normal
+        > - Equip
+        > - Field
+        > - Quick-Play
+        > - Continuous
+        > - Ritual
+    > - Trap
+        > - Normal
+        > - Continuous
+        > - Counter
 
 </details>
