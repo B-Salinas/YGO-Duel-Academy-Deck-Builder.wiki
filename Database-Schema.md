@@ -20,75 +20,7 @@
 - FOREIGN KEY `title_id` REFERENCES `Titles(id)`
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
 
-# `Decks`
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| name            | string        | not null                      |
-| user_id         | integer       | not null, foreignKey          |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
-
-- A `deck` **.belongsTo** a `user`
-- A `deck` **.hasMany** `monster_cards`
-- A `deck` **.hasMany** `spell_trap_cards`
-- FOREIGN KEY `user_id` REFERENCES `Users(id)`
-
-# `Monster Cards`
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| user_id         | integer       | not null, foreignKey          |
-| deck_id         | integer       | foriegnKey                    |
-| card_id         | integer       | not null                      |
-| name            | string        | not null                      |
-| type            | integer       | not null, foreignKey          |
-| desc            | text          | not null                      |
-| atk             | integer       | not null                      |
-| def             | integer       | not null                      |
-| level           | integer       | not null                      |
-| race            | integer       | not null, foreignKey          |
-| attribute       | integer       | not null, foreignKey          |
-| img_url         | string        | not null                      |
-| img_url_small   | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
-
-- A `monster_card` **.belongsTo** a `user`
-- A `monster_card` **.belongsTo** a `deck`
-- FOREIGN KEY `user_id` REFERENCES `Users(id)`
-- FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
-- FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
-- FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
-- FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
-
-# `Spell / Trap Cards`
-| **Column Name** | **Data Type** | **Details**                   |
-|-----------------|---------------|-------------------------------|
-| id              | integer       | serial, not null, primary key |
-| user_id         | integer       | not null, foreignKey          |
-| deck_id         | integer       | foriegnKey                    |
-| card_id         | integer       | not null                      |
-| name            | string        | not null                      |
-| type            | integer       | not null, foreignKey          |
-| desc            | text          | not null                      |
-| race            | integer       | not null, foreignKey          |
-| img_url         | string        | not null                      |
-| img_url_small   | string        | not null                      |
-| created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
-
-- A `spell_trap_card` **.belongsTo** a `user`
-- A `spell_trap_card` **.belongsTo** a `deck`
-- FOREIGN KEY `user_id` REFERENCES `Users(id)`
-- FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
-- FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
-- FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
-
-# Additional Tables 
-
-### Users
-
+### Additional Tables
 <details>
   <summary> <code> Dorms </code> </summary>
     <br>
@@ -154,8 +86,49 @@
 
 </details>
 
-### Monster Cards
+# `Decks`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| name            | string        | not null                      |
+| user_id         | integer       | not null, foreignKey          |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
 
+- A `deck` **.belongsTo** a `user`
+- A `deck` **.hasMany** `monster_cards`
+- A `deck` **.hasMany** `spell_trap_cards`
+- FOREIGN KEY `user_id` REFERENCES `Users(id)`
+
+# `Monster Cards`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| user_id         | integer       | not null, foreignKey          |
+| deck_id         | integer       | foriegnKey                    |
+| card_id         | integer       | not null                      |
+| name            | string        | not null                      |
+| type            | integer       | not null, foreignKey          |
+| desc            | text          | not null                      |
+| atk             | integer       | not null                      |
+| def             | integer       | not null                      |
+| level           | integer       | not null                      |
+| race            | integer       | not null, foreignKey          |
+| attribute       | integer       | not null, foreignKey          |
+| img_url         | string        | not null                      |
+| img_url_small   | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
+
+- A `monster_card` **.belongsTo** a `user`
+- A `monster_card` **.belongsTo** a `deck`
+- FOREIGN KEY `user_id` REFERENCES `Users(id)`
+- FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
+- FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
+- FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
+- FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
+
+### Additional Tables
 <details>
   <summary> <code> Monster Card Types <code> </summary>
     <br>
@@ -238,8 +211,30 @@
 
 </details>
 
-### Spell / Trap Cards
+# `Spell / Trap Cards`
+| **Column Name** | **Data Type** | **Details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | serial, not null, primary key |
+| user_id         | integer       | not null, foreignKey          |
+| deck_id         | integer       | foriegnKey                    |
+| card_id         | integer       | not null                      |
+| name            | string        | not null                      |
+| type            | integer       | not null, foreignKey          |
+| desc            | text          | not null                      |
+| race            | integer       | not null, foreignKey          |
+| img_url         | string        | not null                      |
+| img_url_small   | string        | not null                      |
+| created_at      | datetime      | not null                      | 
+| updated_at      | datetime      | not null                      |
 
+- A `spell_trap_card` **.belongsTo** a `user`
+- A `spell_trap_card` **.belongsTo** a `deck`
+- FOREIGN KEY `user_id` REFERENCES `Users(id)`
+- FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
+- FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
+- FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
+
+### Additional Tables
 <details>
   <summary> <code> Spell / Trap Card Types </code> </summary>
     <br>
