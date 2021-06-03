@@ -76,6 +76,8 @@ The available profile images are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- FOREIGN KEY `user_id` REFERENCES `Users(id)`
+
 # `Monster Cards`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -96,6 +98,8 @@ The available profile images are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- FOREIGN KEY `user_id` REFERENCES `Users(id)`
+- FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
 - FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
 - FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
 - FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
@@ -149,6 +153,8 @@ The available monster card attributes are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- FOREIGN KEY `user_id` REFERENCES `Users(id)`
+- FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
 - FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
 - FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
 
