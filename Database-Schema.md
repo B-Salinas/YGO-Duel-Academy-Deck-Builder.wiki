@@ -22,6 +22,7 @@
 
 <details>
   <summary> <code> Dorms </code> </summary>
+    <br>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -41,6 +42,7 @@
 
 <details>
   <summary> <code> Titles </code> </summary>
+    <br> 
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -66,6 +68,7 @@
 
 <details>
   <summary> <code> Profile Images </code> </summary>
+    <br> 
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -131,7 +134,8 @@
 
 
 <details>
-    <summary> <code> Monster Card Types <code> </summary>
+  <summary> <code> Monster Card Types <code> </summary>
+    <br>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -151,7 +155,8 @@
 
 
 <details>
-    <summary> <code> Monster Card Races </code> </summary>
+  <summary> <code> Monster Card Races </code> </summary>
+    <br>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -193,7 +198,8 @@
 
 
 <details>
-    <summary> <code> Monster Card Attributes </code> </summary>
+  <summary> <code> Monster Card Attributes </code> </summary>
+    <br>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -238,7 +244,8 @@
 
 
 <details>
-    <summary> <code> Spell / Trap Card Types </code> </summary>
+  <summary> <code> Spell / Trap Card Types </code> </summary>
+    <br>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -254,7 +261,8 @@
 </details>
 
 <details>
-    <summary> <code> Spell / Trap Card Races </code> </summary>
+  <summary> <code> Spell / Trap Card Races </code> </summary>
+    <br> 
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -264,16 +272,16 @@
 | updated_at      | datetime      | not null                      |
 
 > The available spell / trap card races are:
-> - Spell
-    - Normal
-    - Equip
-    - Field
-    - Quick-Play
-    - Continuous
-    - Ritual
-> - Trap
-    - Normal
-    - Continuous
-    - Counter
+> **Spell**:
+> - Normal
+> - Equip
+> - Field
+> - Quick-Play
+> - Continuous
+> - Ritual
+> **Trap**:
+> - Normal
+> - Continuous
+> - Counter
 
 </details>
