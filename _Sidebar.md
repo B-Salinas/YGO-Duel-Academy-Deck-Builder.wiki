@@ -4,8 +4,6 @@ Navigation
 - [Database Schema](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Database-Schema)
 - [Feature List](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Feature-List)
 - [Frontend Routes](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Frontend-Routes)
-- [User Stories](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/User-Stories)
-
 
 Check out the developer behind this project!
 
