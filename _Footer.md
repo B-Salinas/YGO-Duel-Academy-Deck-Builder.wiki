@@ -8,6 +8,4 @@
   <a href="https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Feature-List">Feature List</a> 
   · 
   <a href="https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Frontend-Routes">Frontend Routes</a>
-  · 
-  <a href="https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/User-Stories">User Stories</a>
 </p>
