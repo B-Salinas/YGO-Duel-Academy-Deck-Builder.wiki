@@ -21,7 +21,7 @@
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
 
 <details>
-  <summary> <h4> <code> Dorms </code> </h4> </summary>
+  <summary> <code> Dorms </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -40,7 +40,7 @@
 
 
 <details>
-  <summary> <h4> <code> Titles </code> </h4> </summary>
+  <summary> <code> Titles </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -65,7 +65,7 @@
 
 
 <details>
-  <summary> <h4> <code> Profile Images </code> </h4> </summary>
+  <summary> <code> Profile Images </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -131,7 +131,7 @@
 
 
 <details>
-    <summary> <h4> <code> Monster Card Types <code> </h4> </summary>
+    <summary> <code> Monster Card Types <code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -151,7 +151,7 @@
 
 
 <details>
-    <summary> <h4> <code> Monster Card Races </code> </h4> </summary>
+    <summary> <code> Monster Card Races </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -193,7 +193,7 @@
 
 
 <details>
-    <summary> <h4> <code> Monster Card Attributes </code> </h4> </summary>
+    <summary> <code> Monster Card Attributes </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -238,7 +238,7 @@
 
 
 <details>
-    <summary> <h4> <code> Spell / Trap Card Types </code> </h4> </summary>
+    <summary> <code> Spell / Trap Card Types </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -254,7 +254,7 @@
 </details>
 
 <details>
-    <summary> <h4> <code> Spell / Trap Card Races </code> </h4> </summary>
+    <summary> <code> Spell / Trap Card Races </code> </summary>
 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -265,15 +265,15 @@
 
 > The available spell / trap card races are:
 > - Spell
-    > - Normal
-    > - Equip
-    > - Field
-    > - Quick-Play
-    > - Continuous
-    > - Ritual
+    - Normal
+    - Equip
+    - Field
+    - Quick-Play
+    - Continuous
+    - Ritual
 > - Trap
-    > - Normal
-    > - Continuous
-    > - Counter
+    - Normal
+    - Continuous
+    - Counter
 
 </details>
