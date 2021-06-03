@@ -269,16 +269,16 @@
 | updated_at      | datetime      | not null                      |
 
 > The available spell / trap card races are:  
-> - **Spell**:  
-> - - Normal
-> - - Equip
-> - - Field
-> - - Quick-Play
-> - - Continuous
-> - - Ritual
-> - **Trap**:  
-> - - Normal
-> - - Continuous
-> - - Counter
+> - Spell:  
+>   - Normal
+>   - Equip
+>   - Field
+>   - Quick-Play
+>   - Continuous
+>   - Ritual
+> - Trap:  
+>   - Normal
+>   - Continuous
+>   - Counter
 
 </details>
