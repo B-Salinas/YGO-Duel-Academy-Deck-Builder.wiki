@@ -20,9 +20,9 @@
 - FOREIGN KEY `title_id` REFERENCES `Titles(id)`
 - FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
 
-<details open="open">
-  <summary>#### `Dorms`</summary>
-  
+<details>
+  <summary> <h2> Dorms </h2> </summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -34,11 +34,14 @@
 > - Silfer Red Dorm
 > - Ra Yellow Dorm
 > - Obelisk Blue Dorm
+
 </details>
 
 
 
-#### `Titles`
+<details>
+  <summary> <h2> Titles </h2> </summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -57,7 +60,13 @@
 > - Prince of Games
 > - King of Games
 
-#### `Profile Images`
+</details>
+
+
+
+<details>
+  <summary> <h2> Profile Images </h2> </summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -74,6 +83,9 @@
 > - Alexis Rhodes
 > - Chazz Princeton
 > - Zane Truesdale
+
+</details>
+
 
 # `Decks`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -117,7 +129,10 @@
 - FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
 - FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
 
-#### `Monster Card Types`
+
+<details>
+    <summary> <h2> Monster Card Types </h2> </summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -131,7 +146,13 @@
 > - Ritual
 > - Fusion
 
-#### `Monster Card Races`
+</details>
+
+
+
+<details>
+    <summary> <h2> Monster Card Races </h2> </summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -167,7 +188,13 @@
 > - Divine Beast
 > - Creator-God
 
-#### `Monster Card Attributes`
+</details>
+
+
+
+<details>
+    <summary> <h2> Monster Card Attributes </h2> </summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -183,6 +210,8 @@
 > - Water
 > - Wind
 > - Divine
+
+</details>
 
 # `Spell / Trap Cards`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -207,7 +236,10 @@
 - FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
 - FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
 
-#### `Spell / Trap Card Types`
+
+<details>
+    <summary><h2>Spell / Trap Card Types</h2></summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -219,8 +251,11 @@
 > - Spell
 > - Trap
 
+</details>
 
-#### `Spell / Trap Card Races`
+<details>
+<summary><h2>Spell / Trap Card Races</h2></summary>
+
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -240,3 +275,5 @@
     > - Normal
     > - Continuous
     > - Counter
+
+</details>
