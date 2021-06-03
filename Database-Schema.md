@@ -13,7 +13,7 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-### `Dorms`
+#### `Dorms`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -26,7 +26,7 @@ The available dorms are:
 - Ra Yellow Dorm
 - Obelisk Blue Dorm
 
-### `Titles`
+#### `Titles`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -45,7 +45,7 @@ The available titles are:
 - Prince of Games
 - King of Games
 
-### `Profile Images`
+#### `Profile Images`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -96,8 +96,7 @@ The available profile images are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-
-### `Monster Card Types`
+#### `Monster Card Types`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -108,7 +107,7 @@ The available profile images are:
 The available monster card types are:
 - 
 
-### `Monster Card Races`
+#### `Monster Card Races`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -119,7 +118,7 @@ The available monster card types are:
 The available monster card races are:
 - 
 
-### `Monster Card Attributes`
+#### `Monster Card Attributes`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -146,7 +145,7 @@ The available monster card attributes are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-### `Spell / Trap Card Types`
+#### `Spell / Trap Card Types`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -155,9 +154,10 @@ The available monster card attributes are:
 | updated_at      | datetime      | not null                      |
 
 The available spell / trap card types are:
-- 
+- Spell
+- Trap
 
-### `Spell / Trap Card Races`
+#### `Spell / Trap Card Races`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
