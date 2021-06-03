@@ -2,7 +2,9 @@
 
 **YGO Duel Academy Deck Builder** is a clone of Yu-Gi-Oh! GX: Duel Academy in-game Deck Builder for the Gameboy Advanced. Duelists can browse through cards they own in their trunk or aquire new cards through the built-in store. Duelists can also create, edit, sort / filter, rename, or delete decks 
 
-![Yugioh Gif](https://thumbs.gfycat.com/GargantuanSneakyArabianwildcat-max-1mb.gif)
+<p align="center">
+  <img src="http://yugiohtracker.com/img/wait2.gif" alt="Yami Yugi Drawing a Card">
+</p>
 
 ### [API Documentation](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend.
