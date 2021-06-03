@@ -38,7 +38,7 @@ The available dorms are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available titles are:
+> The available titles are:
 - Apprentice Duelist (Default)
 - Average Duelist
 - Fiery Duelist
