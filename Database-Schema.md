@@ -13,6 +13,10 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
+- FOREIGN KEY `dorm_id` REFERENCES `Dorms(id)`
+- FOREIGN KEY `title_id` REFERENCES `Titles(id)`
+- FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
+
 #### `Dorms`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
@@ -58,14 +62,10 @@ The available profile images are:
 - Jaden Yuki
 - Syrus Truesdale
 - Chumley Huffington
-- Blair Flannigan
 - Bason Misawa
 - Alexis Rhodes
 - Chazz Princeton
 - Zane Truesdale
-- Dr. Crowler
-- Fonda Fontaine
-- Chancellor Sheppard
 
 # `Decks`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -95,6 +95,10 @@ The available profile images are:
 | img_url_small   | string        | not null                      |
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
+
+- FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
+- FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
+- FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
 
 #### `Monster Card Types`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -144,6 +148,9 @@ The available monster card attributes are:
 | img_url_small   | string        | not null                      |
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
+
+- FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
+- FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
 
 #### `Spell / Trap Card Types`
 | **Column Name** | **Data Type** | **Details**                   |
