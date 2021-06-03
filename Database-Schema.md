@@ -25,10 +25,10 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available dorms are:
-- Silfer Red Dorm
-- Ra Yellow Dorm
-- Obelisk Blue Dorm
+> The available dorms are:
+> - Silfer Red Dorm
+> - Ra Yellow Dorm
+> - Obelisk Blue Dorm
 
 #### `Titles`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -57,15 +57,15 @@ The available dorms are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available profile images are:
-- Pharaoh (Default)
-- Jaden Yuki
-- Syrus Truesdale
-- Chumley Huffington
-- Bason Misawa
-- Alexis Rhodes
-- Chazz Princeton
-- Zane Truesdale
+> The available profile images are:
+> - Pharaoh (Default)
+> - Jaden Yuki
+> - Syrus Truesdale
+> - Chumley Huffington
+> - Bason Misawa
+> - Alexis Rhodes
+> - Chazz Princeton
+> - Zane Truesdale
 
 # `Decks`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -112,8 +112,8 @@ The available profile images are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available monster card types are:
-- 
+> The available monster card types are:
+> - 
 
 #### `Monster Card Races`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -123,8 +123,8 @@ The available monster card types are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available monster card races are:
-- 
+> The available monster card races are:
+> - 
 
 #### `Monster Card Attributes`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -134,8 +134,8 @@ The available monster card races are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available monster card attributes are:
-- 
+> The available monster card attributes are:
+> - 
 
 # `Spell / Trap Cards`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -166,9 +166,9 @@ The available monster card attributes are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available spell / trap card types are:
-- Spell
-- Trap
+> The available spell / trap card types are:
+> - Spell
+> - Trap
 
 #### `Spell / Trap Card Races`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -178,5 +178,5 @@ The available spell / trap card types are:
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-The available spell / trap card races are:
-- 
+> The available spell / trap card races are:
+> - 
