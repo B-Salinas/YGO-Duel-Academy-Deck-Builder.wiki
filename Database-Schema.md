@@ -36,11 +36,10 @@
 > - Ra Yellow Dorm
 > - Obelisk Blue Dorm
 
-  <br>
 </details>
 
 
-
+<br>
 <details>
   <summary> <code> Titles </code> </summary>
     <br> 
@@ -63,11 +62,10 @@
 > - Prince of Games
 > - King of Games
 
-  <br>
 </details>
 
 
-
+<br>
 <details>
   <summary> <code> Profile Images </code> </summary>
     <br> 
@@ -89,7 +87,6 @@
 > - Chazz Princeton
 > - Zane Truesdale
 
-  <br>
 </details>
 
 
@@ -153,7 +150,6 @@
 > - Ritual
 > - Fusion
 
-  <br>
 </details>
 
 
@@ -197,7 +193,6 @@
 > - Divine Beast
 > - Creator-God
 
-  <br>
 </details>
 
 
@@ -222,7 +217,6 @@
 > - Wind
 > - Divine
 
-  <br> 
 </details>
 
 # `Spell / Trap Cards`
@@ -264,7 +258,6 @@
 > - Spell
 > - Trap
 
-  <br>
 </details>
 
 <details>
@@ -278,22 +271,17 @@
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
-> The available spell / trap card races are:
-<br>
-
-> **Spell**:
+> The available spell / trap card races are:  
+> **Spell**:  
 > - Normal
 > - Equip
 > - Field
 > - Quick-Play
 > - Continuous
 > - Ritual
-<br>
-
-> **Trap**:
+> **Trap**:  
 > - Normal
 > - Continuous
 > - Counter
 
-  <br>
 </details>
