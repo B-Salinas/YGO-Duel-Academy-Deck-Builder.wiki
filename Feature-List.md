@@ -1,6 +1,3 @@
-# Feature List
-_YGO DA Deck Builder_ is inspired by the Yu-Gi-Oh! GX Duel Academy's Deck Editor feature. Duelists can buy new packs of cards, browse cards they already own, create new decks, or edit and delete existing decks. 
-
 ## 1. User Authenticate
 - Users can register, log in, and log out.
 - Users can use a demo log in to try out the site.
