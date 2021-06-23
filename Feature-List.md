@@ -14,13 +14,13 @@
 ## 4. Deck
 - Logged in Duelists can browse through cards within their deck.
 - Logged in Duelists can sort or filter through the cards within their deck.
-- Logged in Duelists can cycle through different decks they have created.
+- Logged in Duelists can cycle through their Deck List of different decks they have created.
 - Logged in Duelists can create, edit, rename, or delete their decks. 
-- **Logged in Duelists can only have a maximum of 9 decks.**
+- **Logged in Duelists can only have a maximum of 8 decks.**
 
 ## 5. Store
-- Logged in Duelists can aquire new packs of cards available at the Store.
-- Logged in Duelists can only aquire 2 free packs of 5 cards a day. 
+- Logged in Duelists can acquire new packs of cards available at the Store.
+- Logged in Duelists can only acquire 2 free packs of 5 cards a day. 
 - All Logged in Duelists can see the packs of cards available at the Store.
 
 ## 6. Profile
