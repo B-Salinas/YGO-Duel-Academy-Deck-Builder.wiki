@@ -1,5 +1,6 @@
 [[/images/YGO-DA-Deck-Builder.png|YGO DA Deck Builder Database Schema]]
 
+<!-- I definitely need to change and update my database schema -->
 # `Users`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|

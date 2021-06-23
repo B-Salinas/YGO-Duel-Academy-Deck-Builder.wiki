@@ -4,13 +4,16 @@
 - `GET /`
 
 ### Menu
-- `GET /` (after authentication)
+- `GET /mainmenu` (after authentication)
 
 ### Deck Editor
-- `GET /Edit-Deck`
+- `GET /deck-bulder`
+
+#### Deck List
+- `GET /deck-list`
 
 ### Store
-- `GET /Store`
+- `GET /store`
 
 ### Profile
-- `GET /Duelist/:id`
+- `GET /users/:id`
