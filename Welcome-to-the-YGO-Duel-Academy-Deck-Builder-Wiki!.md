@@ -2,6 +2,7 @@
 
 <p align="center">
   <img src="http://yugiohtracker.com/img/wait2.gif" alt="Yami Yugi Drawing a Card">
+  <img src="images/ygo-da-deck-view.jpeg" alt="Deck view from GBA">
 </p>
 
 ### [API Documentation](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/API-Documentation)
