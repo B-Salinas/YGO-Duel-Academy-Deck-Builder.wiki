@@ -18,6 +18,8 @@ List of features needed for the minimum viable product, MVP.
 ### [Frontend Routes](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with.
 
+---
+
 <p align="center">
   <img src="http://yugiohtracker.com/img/wait2.gif" alt="Yami Yugi Drawing a Card">
 </p>
