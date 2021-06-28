@@ -1,4 +1,4 @@
-[[/images/YGO-DA-Deck-Builder.png|YGO DA Deck Builder Database Schema]]
+[[https://dbdiagram.io/d/608b6ffdb29a09603d12c819|YGO DA Deck Builder Database Schema]]
 
 <!-- I definitely need to change and update my database schema -->
 # `Users`
