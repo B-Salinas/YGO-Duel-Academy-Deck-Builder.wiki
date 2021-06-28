@@ -20,7 +20,7 @@ List of features needed for the minimum viable product, MVP.
 Routes that return an HTML page that the user can interact with.
 
 ### [Mock Up](https://en.wikipedia.org/wiki/HTTP_404)
-
+Initial design plans for this project.
 
 ---
 
