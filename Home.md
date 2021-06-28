@@ -19,6 +19,9 @@ List of features needed for the minimum viable product, MVP.
 ### [Frontend Routes](https://github.com/B-Salinas/YGO-Duel-Academy-Deck-Builder/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with.
 
+### [Mock Up](https://en.wikipedia.org/wiki/HTTP_404)
+
+
 ---
 
 <p align="center">
