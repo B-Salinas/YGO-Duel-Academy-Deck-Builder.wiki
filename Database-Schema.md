@@ -8,30 +8,30 @@
 | name            | string        | not null                      |
 | email           | string        | not null, unique              |
 | hashed_password | string.binary | not null                      |
-| dorm_id         | integer       | not null, foreignKey          |
-| title_id        | integer       | not null, foreignKey          |
-| profile_img     | integer       | not null, foreignKey          |
+| dorm_id         | string        | not null, foreignKey          |
+| title_id        | string        | not null, foreignKey          |
+| profile_img     | string        | not null, foreignKey          |
 | created_at      | datetime      | not null                      | 
 | updated_at      | datetime      | not null                      |
 
 - A `user` **.hasMany** `decks`
 - A `user` **.hasMany** `monster_cards`
 - A `user` **.hasMany** `spell_trap_cards`
-- FOREIGN KEY `dorm_id` REFERENCES `Dorms(id)`
+<!-- - FOREIGN KEY `dorm_id` REFERENCES `Dorms(id)`
 - FOREIGN KEY `title_id` REFERENCES `Titles(id)`
-- FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
+- FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)` -->
 
-### Additional Tables
+### Additional Information
 <details>
   <summary> <code> Dorms </code> </summary>
     <br>
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | name            | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available dorms are:
 > - Silfer Red Dorm
@@ -44,12 +44,12 @@
   <summary> <code> Titles </code> </summary>
     <br> 
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | name            | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available titles are:
 > - Apprentice Duelist (Default)
@@ -67,13 +67,13 @@
 <details>
   <summary> <code> Profile Images </code> </summary>
     <br> 
-
+<!-- 
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | img_url         | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available profile images are:
 > - Pharaoh (Default)
@@ -109,13 +109,13 @@
 | deck_id         | integer       | foriegnKey                    |
 | card_id         | integer       | not null                      |
 | name            | string        | not null                      |
-| type            | integer       | not null, foreignKey          |
+| type            | string        | not null, foreignKey          |
 | desc            | text          | not null                      |
 | atk             | integer       | not null                      |
 | def             | integer       | not null                      |
 | level           | integer       | not null                      |
-| race            | integer       | not null, foreignKey          |
-| attribute       | integer       | not null, foreignKey          |
+| race            | string        | not null, foreignKey          |
+| attribute       | string        | not null, foreignKey          |
 | img_url         | string        | not null                      |
 | img_url_small   | string        | not null                      |
 | created_at      | datetime      | not null                      | 
@@ -125,21 +125,21 @@
 - A `monster_card` **.belongsTo** a `deck`
 - FOREIGN KEY `user_id` REFERENCES `Users(id)`
 - FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
-- FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
+<!-- - FOREIGN KEY `type` REFERENCES `Monster Card Types(id)`
 - FOREIGN KEY `race` REFERENCES `Monster Card Races(id)`
-- FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)`
+- FOREIGN KEY `attributes` REFERENCES `Monster Card Attributes(id)` -->
 
-### Additional Tables
+### Additional Information
 <details>
   <summary> <code> Monster Card Types <code> </summary>
     <br>
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | type            | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available monster card types are:
 > - Normal
@@ -153,12 +153,12 @@
   <summary> <code> Monster Card Races </code> </summary>
     <br>
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | race            | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available monster card races are:
 > - Zombie 
@@ -194,12 +194,12 @@
   <summary> <code> Monster Card Attributes </code> </summary>
     <br>
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | attributes      | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available monster card attributes are:
 > - Dark
@@ -220,9 +220,9 @@
 | deck_id         | integer       | foriegnKey                    |
 | card_id         | integer       | not null                      |
 | name            | string        | not null                      |
-| type            | integer       | not null, foreignKey          |
+| type            | string       | not null, foreignKey          |
 | desc            | text          | not null                      |
-| race            | integer       | not null, foreignKey          |
+| race            | string       | not null, foreignKey          |
 | img_url         | string        | not null                      |
 | img_url_small   | string        | not null                      |
 | created_at      | datetime      | not null                      | 
@@ -232,20 +232,20 @@
 - A `spell_trap_card` **.belongsTo** a `deck`
 - FOREIGN KEY `user_id` REFERENCES `Users(id)`
 - FOREIGN KEY `deck_id` REFERENCES `Decks(id)`
-- FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
-- FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)`
+<!-- - FOREIGN KEY `type` REFERENCES `Spell / Trap Card Types(id)`
+- FOREIGN KEY `race` REFERENCES `Spell / Trap Card Races(id)` -->
 
-### Additional Tables
+### Additional Information
 <details>
   <summary> <code> Spell / Trap Card Types </code> </summary>
     <br>
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | type            | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available spell / trap card types are:
 > - Spell
@@ -257,12 +257,12 @@
   <summary> <code> Spell / Trap Card Races </code> </summary>
     <br> 
 
-| **Column Name** | **Data Type** | **Details**                   |
+<!-- | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
 | races           | string        | not null                      |
 | created_at      | datetime      | not null                      | 
-| updated_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      | -->
 
 > The available spell / trap card races are:  
 > - Spell:  
