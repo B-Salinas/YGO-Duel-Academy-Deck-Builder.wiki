@@ -7,7 +7,7 @@
 - `GET /mainmenu` (after authentication)
 
 ### Deck Editor
-- `GET /deck-bulder`
+- `GET /deck-bulder` (which contains both the Trunk and the Individual Deck)
 
 #### Deck List
 - `GET /deck-list`
