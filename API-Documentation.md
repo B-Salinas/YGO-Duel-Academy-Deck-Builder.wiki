@@ -12,36 +12,37 @@ This web app allows the following API routes to dynamically update the page to c
 - **POST** - Creates a new duelist's session.
 
 
-## Duelists
-### `api/duelists`
+## Users
+### `api/users`
 - **POST** - Creates a duelist
 
-### `api/duelists/:id`
+### `api/users/:id`
 - **GET** - Retrieves a duelist's profile
 - **PATCH** - Updates a duelist's profile details
 - **DELETE** - Deletes a duelist's profile
 
-### `api/duelists/:id/decks`
-- **GET** - Retrieves all decks a duelist has created
+<!-- User's Decks -->
+### `api/users/:id/decks`
+- **GET** - Retrieves all decks a duelist owns
+- **POST** - Creates a new deck for a duelist
 
-### `api/duelists/:id/decks/:id`
+### `api/users/:id/decks/:id`
 - **GET** - Retrieves a duelist's deck
 - **PATCH** - Updates a duelist's deck details
 - **DELETE** - Deletes a duelist's deck
 
-<!-- I think how I think about the trunk is wrong -->
-### `api/duelists/:id/cards`
+<!-- User's Trunk -->
+### `api/users/:id/cards`
 - **GET** - Retrieves all cards in a duelist's trunk
 
-### `api/duelists/:id/cards/:id`
-- **GET** - Retrieves a duelist's card
-- **DELETE** - Deletes a duelist's card
+### `api/users/:id/cards/:id`
+- **GET** - Retrieves a duelist's individual card
+- **DELETE** - Deletes a duelist's individual card
 
 
-<!-- I don't even know how to begin thinking about the store -->
 ## Store
 ### `api/store/packs`
 - **GET** - Retrieves all packs of cards
 
 ### `api/store/packs/:id`
-- **GET** - Retrieves a specific pack of cards
+- **GET** - Retrieves a specific pack of cards (a random selection of cards)
