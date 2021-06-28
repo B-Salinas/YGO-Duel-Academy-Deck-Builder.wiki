@@ -1,7 +1,6 @@
-# API Routes
-This web app allows the following API routes to dynamically update the page to create a single-page app-like feel for specific features for the user. 
 
-## Session
+
+# Session
 ### `api/auth/login`
 - **POST** - Creates an existing duelist's session
 
@@ -12,7 +11,7 @@ This web app allows the following API routes to dynamically update the page to c
 - **POST** - Creates a new duelist's session.
 
 
-## Users
+# Users
 ### `api/users`
 - **POST** - Creates a duelist
 
@@ -21,7 +20,7 @@ This web app allows the following API routes to dynamically update the page to c
 - **PATCH** - Updates a duelist's profile details
 - **DELETE** - Deletes a duelist's profile
 
-<!-- User's Decks -->
+## User's Decks
 ### `api/users/:id/decks`
 - **GET** - Retrieves all decks a duelist owns
 - **POST** - Creates a new deck for a duelist
@@ -31,7 +30,7 @@ This web app allows the following API routes to dynamically update the page to c
 - **PATCH** - Updates a duelist's deck details
 - **DELETE** - Deletes a duelist's deck
 
-<!-- User's Trunk -->
+## User's Trunk
 ### `api/users/:id/cards`
 - **GET** - Retrieves all cards in a duelist's trunk
 
@@ -40,7 +39,7 @@ This web app allows the following API routes to dynamically update the page to c
 - **DELETE** - Deletes a duelist's individual card
 
 
-## Store
+# Store
 ### `api/store/packs`
 - **GET** - Retrieves all packs of cards
 
