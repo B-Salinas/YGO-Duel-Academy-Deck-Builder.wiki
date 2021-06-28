@@ -1,7 +1,7 @@
 [[/images/YGO-DA-Deck-Builder.png|YGO DA Deck Builder Database Schema]]
 
 <!-- I definitely need to change and update my database schema -->
-# `Users`
+<!-- # `Users`
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | serial, not null, primary key |
@@ -19,7 +19,7 @@
 - A `user` **.hasMany** `spell_trap_cards`
 - FOREIGN KEY `dorm_id` REFERENCES `Dorms(id)`
 - FOREIGN KEY `title_id` REFERENCES `Titles(id)`
-- FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)`
+- FOREIGN KEY `profile_img` REFERENCES `Profile Images(id)` -->
 
 ### Additional Tables
 <details>
