@@ -4,9 +4,13 @@
 - Users cannot access any features (acquiring new cards, browsing owned cards, or building decks) if they are not signed in.
 
 <p align="center">
-  <img src="mockup/HOME.png" alt="Home Page" width="250px" height="150px" >
-  <img src="mockup/NEW-GAME.png" alt="New Game" width="250px" height="150px">
-  <img src="mockup/CONTINUE.png" alt="Contine" width="250px" height="150px">
+    <img src="mockup/NEW-GAME.png" alt="New Game" width="250px" height="150px">
+    <img src="mockup/CONTINUE.png" alt="Contine" width="250px" height="150px">
+</p>
+
+<p align="center">
+    <img src="mockup/HOME.png" alt="Home Page" width="250px" height="150px">
+    <img src="mockup/MAIN-MENU.png" alt="New Game" width="250px" height="150px">
 </p>
 
 ## 2. Hosting on Heroku
@@ -25,13 +29,13 @@
 - **Logged in Duelists can only have a maximum of 8 decks.**
 
 <p align="center">
-  <img src="mockup/DECK-MENU.png" alt="Deck Menu" width="250px" height="150px" >
-  <img src="mockup/DECK-MENU-ACTIONS.png" alt="Deck Menu Actions" width="250px" height="150px">
-  <img src="mockup/SINGLE-CARD.png" alt="Single Card View" width="250px" height="150px">
+    <img src="mockup/DECK-MENU.png" alt="Deck Menu" width="250px" height="150px" >
+    <img src="mockup/DECK-MENU-ACTIONS.png" alt="Deck Menu Actions" width="250px" height="150px">
+    <img src="mockup/DECK-LIST.png" alt="Deck List" width="250px" height="150px">
 </p>
-
+  
 <p align="center">
- <img src="mockup/DECK-LIST.png" alt="Deck List" width="250px" height="150px">
+    <img src="mockup/SINGLE-CARD.png" alt="Single Card View" width="250px" height="150px">
 </p>
 
  
@@ -41,7 +45,7 @@
 - All Logged in Duelists can see the packs of cards available at the Store.
 
 <p align="center">
-  <img src="mockup/STORE.png" alt="Store" width="250px" height="150px" >
+  <img src="mockup/STORE.png" alt="Store" width="350px" height="250px" >
 </p>
 
 ## 6. Profile
@@ -55,7 +59,8 @@
     - Number of Decks Created / 9 (not editable)
 
 <p align="center">
-  <img src="mockup/PROFILE-MENU.png" alt="Profile Page" width="250px" height="150px" >
+  <img src="mockup/PROFILE-MENU.png" alt="Profile Page" width="250px" height="150px">
+  <img src="mockup/ABOUT-THE-DEV.png" alt="Profile Page" width="250px" height="150px">
 </p>
 
 # Bonus Features
