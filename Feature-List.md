@@ -4,9 +4,9 @@
 - Users cannot access any features (acquiring new cards, browsing owned cards, or building decks) if they are not signed in.
 
 <p align="center">
-  <img src="mockup/HOME.png" alt="Home Page" width="290px" height="200px" >
-  <img src="mockup/NEW-GAME.png" alt="New Game" width="290px" height="200px">
-  <img src="mockup/CONTINUE.png" alt="Contine" width="290px" height="200px">
+  <img src="mockup/HOME.png" alt="Home Page" width="250px" height="175px" >
+  <img src="mockup/NEW-GAME.png" alt="New Game" width="250px" height="175px">
+  <img src="mockup/CONTINUE.png" alt="Contine" width="250px" height="175px">
 </p>
 
 ## 2. Hosting on Heroku
