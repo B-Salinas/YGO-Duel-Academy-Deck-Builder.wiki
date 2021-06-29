@@ -59,8 +59,8 @@
     - Number of Decks Created / 9 (not editable)
 
 <p align="center">
-  <img src="mockup/PROFILE-MENU.png" alt="Profile Page" width="250px" height="150px">
-  <img src="mockup/ABOUT-THE-DEV.png" alt="Profile Page" width="250px" height="150px">
+  <img src="mockup/PROFILE-MENU.png" alt="Profile Page" width="350px" height="250px">
+  <img src="mockup/ABOUT-THE-DEV.png" alt="Profile Page" width="350px" height="250px">
 </p>
 
 # Bonus Features
