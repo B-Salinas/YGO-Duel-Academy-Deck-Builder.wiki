@@ -28,9 +28,13 @@
   <img src="mockup/DECK-MENU.png" alt="Deck Menu" width="250px" height="150px" >
   <img src="mockup/DECK-MENU-ACTIONS.png" alt="Deck Menu Actions" width="250px" height="150px">
   <img src="mockup/SINGLE-CARD.png" alt="Single Card View" width="250px" height="150px">
-  <img src="mockup/DECK-LIST.png" alt="Deck List" width="250px" height="150px">
 </p>
 
+<p align="center">
+ <img src="mockup/DECK-LIST.png" alt="Deck List" width="250px" height="150px">
+</p>
+
+ 
 ## 5. Store
 - Logged in Duelists can acquire new packs of cards available at the Store.
 - Logged in Duelists can only acquire 2 free packs of 5 cards a day. 
