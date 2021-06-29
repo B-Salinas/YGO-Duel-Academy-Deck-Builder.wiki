@@ -3,11 +3,11 @@
 - Users can use a demo log in to try out the site.
 - Users cannot access any features (acquiring new cards, browsing owned cards, or building decks) if they are not signed in.
 
-<p align="center">
+<!-- <p align="center">
   <img src="/images/mockup/HOME.png" alt="Home Page" width="290px" height="200px" >
   <img src="/images/mockup/NEW-GAME.png" alt="New Game" width="290px" height="200px">
   <img src="/images/mockup/CONTINUE.png" alt="Contine" width="290px" height="200px">
-</p>
+</p> -->
 
 ## 2. Hosting on Heroku
 
@@ -24,21 +24,21 @@
 - Logged in Duelists can create, edit, rename, or delete their decks. 
 - **Logged in Duelists can only have a maximum of 8 decks.**
 
-<p align="center">
+<!-- <p align="center">
   <img src="/images/mockup/DECK-MENU.png" alt="Home Page" width="290px" height="200px" >
   <img src="/images/mockup/DECK-MENU-ACTIONS.png" alt="New Game" width="290px" height="200px">
   <img src="/images/mockup/SINGLE-CARD.png" alt="Contine" width="290px" height="200px">
   <img src="/images/mockup/DECK-LIST.png" alt="Contine" width="290px" height="200px">
-</p>
+</p> -->
 
 ## 5. Store
 - Logged in Duelists can acquire new packs of cards available at the Store.
 - Logged in Duelists can only acquire 2 free packs of 5 cards a day. 
 - All Logged in Duelists can see the packs of cards available at the Store.
 
-<p align="center">
+<!-- <p align="center">
   <img src="/images/mockup/STORE.png" alt="Home Page" width="290px" height="200px" >
-</p>
+</p> -->
 
 ## 6. Profile
 - Logged in Duelists can view and edit their profile information:
@@ -49,10 +49,10 @@
     - Title
     - Number of Cards Owned / 1200 (not editable)
     - Number of Decks Created / 9 (not editable)
-
+<!-- 
 <p align="center">
   <img src="/images/mockup/PROFILE-MENU.png" alt="Home Page" width="290px" height="200px" >
-</p>
+</p> -->
 
 # Bonus Features
 - Allowing Duelists to pick a default profile picture upon account creation.
