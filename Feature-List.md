@@ -3,11 +3,11 @@
 - Users can use a demo log in to try out the site.
 - Users cannot access any features (acquiring new cards, browsing owned cards, or building decks) if they are not signed in.
 
-<!-- <p align="center">
-  <img src="/images/mockup/HOME.png" alt="Home Page" width="290px" height="200px" >
-  <img src="/images/mockup/NEW-GAME.png" alt="New Game" width="290px" height="200px">
-  <img src="/images/mockup/CONTINUE.png" alt="Contine" width="290px" height="200px">
-</p> -->
+<p align="center">
+  <img src="/mockup/HOME.png" alt="Home Page" width="290px" height="200px" >
+  <img src="/mockup/NEW-GAME.png" alt="New Game" width="290px" height="200px">
+  <img src="/mockup/CONTINUE.png" alt="Contine" width="290px" height="200px">
+</p>
 
 ## 2. Hosting on Heroku
 
