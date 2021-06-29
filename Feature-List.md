@@ -24,21 +24,21 @@
 - Logged in Duelists can create, edit, rename, or delete their decks. 
 - **Logged in Duelists can only have a maximum of 8 decks.**
 
-<!-- <p align="center">
-  <img src="/images/mockup/DECK-MENU.png" alt="Home Page" width="290px" height="200px" >
-  <img src="/images/mockup/DECK-MENU-ACTIONS.png" alt="New Game" width="290px" height="200px">
-  <img src="/images/mockup/SINGLE-CARD.png" alt="Contine" width="290px" height="200px">
-  <img src="/images/mockup/DECK-LIST.png" alt="Contine" width="290px" height="200px">
-</p> -->
+<p align="center">
+  <img src="mockup/DECK-MENU.png" alt="Deck Menu" width="250px" height="150px" >
+  <img src="mockup/DECK-MENU-ACTIONS.png" alt="Deck Menu Actions" width="250px" height="150px">
+  <img src="mockup/SINGLE-CARD.png" alt="Single Card View" width="250px" height="150px">
+  <img src="mockup/DECK-LIST.png" alt="Deck List" width="250px" height="150px">
+</p>
 
 ## 5. Store
 - Logged in Duelists can acquire new packs of cards available at the Store.
 - Logged in Duelists can only acquire 2 free packs of 5 cards a day. 
 - All Logged in Duelists can see the packs of cards available at the Store.
 
-<!-- <p align="center">
-  <img src="/images/mockup/STORE.png" alt="Home Page" width="290px" height="200px" >
-</p> -->
+<p align="center">
+  <img src="mockup/STORE.png" alt="Store" width="250px" height="150px" >
+</p>
 
 ## 6. Profile
 - Logged in Duelists can view and edit their profile information:
@@ -49,10 +49,10 @@
     - Title
     - Number of Cards Owned / 1200 (not editable)
     - Number of Decks Created / 9 (not editable)
-<!-- 
+
 <p align="center">
-  <img src="/images/mockup/PROFILE-MENU.png" alt="Home Page" width="290px" height="200px" >
-</p> -->
+  <img src="mockup/PROFILE-MENU.png" alt="Profile Page" width="250px" height="150px" >
+</p>
 
 # Bonus Features
 - Allowing Duelists to pick a default profile picture upon account creation.
