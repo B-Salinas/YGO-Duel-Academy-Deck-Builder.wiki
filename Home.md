@@ -22,7 +22,7 @@ Routes that return an HTML page that the user can interact with.
 ### [Mock Up](https://xd.adobe.com/view/3ccb6544-dbf4-4a6b-b874-bbfd839d67b6-6998/)
 Initial design plans for this project.
 
----
+
 <h2 align="center"> Thanks for reading! </h2>
 <p align="center">
   <img src="http://yugiohtracker.com/img/wait2.gif" alt="Yami Yugi Drawing a Card">
